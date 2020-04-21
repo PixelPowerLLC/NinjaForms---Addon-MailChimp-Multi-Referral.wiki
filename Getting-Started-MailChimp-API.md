@@ -12,7 +12,7 @@ MailChimp has regional API subdomains and the subdomain for your account is at t
 For example: If your API Key starts with US10 then the specific API URL for your account will become **https://US10.api.mailchimp.com/3.0/**
 
 ## Use a REST tool
-Make life easy and use a REST tool. I use Insomnia which is a free REST tool that includes GraphQL.
+Make life easy and use a REST tool. I use [Insomnia](https://insomnia.rest/) which is a free REST tool that includes GraphQL.
 
 Setup a GET request to your base API URL using **basic authentication**. **Username** can be anything **Password** is your MailChimp API Key
 
