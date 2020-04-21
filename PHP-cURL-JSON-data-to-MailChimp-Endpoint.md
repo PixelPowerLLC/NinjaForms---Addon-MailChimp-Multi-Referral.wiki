@@ -6,7 +6,7 @@ The entire code for this solution is placed in the WordPress functions.php theme
 
 Posting JSON data to the members endpoint will create a new contact. This example show how to execute the cURL post passing the data payload from the WordPress Hook function.
 
-Shows how to construct the JSON data payload
+[How to Build a JSON payload with Ninja Forms Data](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/wiki/Build-a-JSON-payload-with-Ninja-Forms-Data)
 
     function postContact($payload)
     {
