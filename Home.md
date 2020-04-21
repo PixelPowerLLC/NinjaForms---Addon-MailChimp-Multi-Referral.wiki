@@ -6,6 +6,6 @@ Welcome to the NinjaForms---Addon-MailChimp-Multi-Referral wiki!
 
 [Setup MailChimp Lists to accept data / Sending data to the correct fields aka merge fields](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/wiki/Sending-data-to-the-correct-MailChimp-fields-aka-merge-fields)
 
-[Collect Ninja Forms Data and Convert to JSON](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/wiki/_new)
+[How to Build a JSON Payload With Ninja Forms Data](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/wiki/Build-a-JSON-payload-with-Ninja-Forms-Data)
 
 [POST Ninja Forms JSON Data to MailChimp](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/wiki/PHP-POST-Ninja-Forms-data-in-JSON-to-MailChimp-using-cURL)
