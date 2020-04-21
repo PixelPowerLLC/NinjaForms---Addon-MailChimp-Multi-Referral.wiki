@@ -1,6 +1,12 @@
+## CodexWorld Reference Citation
 I used this [CodexWorld](https://www.codexworld.com/post-receive-json-data-using-php-curl/) post as a reference.
 
-I setup my data post as a separate function because my code posts three individual times. This solution is creating new MailChimp contacts by posting Ninja Forms data to the members endpoint. The $payload is the JSON data from the WordPress Hook function in the functions.php file.
+## MailChimp Members Endpoint POST JSON Data
+The entire code for this solution is placed in the WordPress functions.php theme file. This solution posts data multiple times to the same endpoint therefore, the code is in a reusable function. 
+
+Posting JSON data to the members endpoint will create a new contact. This example show how to execute the cURL post passing the data payload from the WordPress Hook function.
+
+Shows how to construct the JSON data payload
 
     function postContact($payload)
     {
