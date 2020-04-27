@@ -26,8 +26,9 @@ The list of contacts in your MailChimp account is referred to as the audience. T
 In this example the first audience field name is "First Name" and the merge field for this field is "FullName". In MailChimp content templates you would use *|Fullname|* to use the data in the field. In script like PHP or Javascript you would use "Fullname" as the key.
 
 For example in PHP
+
 ``
-    'merge_fields' => array(
+        array(
                 'REFEMAIL' => $referring_email,
                 'RBANAME' => $rba_name,
                 'REFNAME' => $referring_name,
