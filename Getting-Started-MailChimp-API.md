@@ -22,3 +22,21 @@ The GET request should return the API REST documentation.
 The list of contacts in your MailChimp account is referred to as the audience. The fields in the audience list represent the data points you want to store for each contact. The merge field represents the external reference name for the audience field. Below the merge fields names are highlighted.
 
 ![Merge Fields Example](https://github.com/PixelPowerLLC/NinjaForms---Addon-MailChimp-Multi-Referral/blob/master/Merge%20Fields.jpg)
+
+In this example the first audience field name is "First Name" and the merge field for this field is "FullName". In MailChimp content templates you would use *|Fullname|* to use the data in the field. In script like PHP or Javascript you would use "Fullname" as the key.
+
+For example in PHP
+``
+    'merge_fields' => array(
+                'REFEMAIL' => $referring_email,
+                'RBANAME' => $rba_name,
+                'REFNAME' => $referring_name,
+                'REFPHONE' => $referring_phone,
+                'FULLNAME' => $referral_name_2,
+                'ADDRESS' => $referral_address_2,
+                'PHONE' => $referral_phone_2,
+                'ZIPCODE' => $referral_zip_2,
+                'CITY' => $referral_city_2,
+                'STATE' => $referral_state_2,
+                'TYPE' => 'Potential Customer'
+            )
